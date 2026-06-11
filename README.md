@@ -76,7 +76,9 @@ AI products fail *quietly* — a retrieval tweak that helps one query silently b
 | Ingestion fidelity | Turn count, role attribution, chronological order, code-block preservation | ✅ 1.0 across the board |
 | Cross-tenant isolation | No query ever carries another owner's ID (5 reader fns, 16 queries) | ✅ 0 leaks |
 | Write-scope gating | Read-only / OAuth callers can't reach the write tool | ✅ 100% refused |
-| Retrieval | Recall@5 0.974 · MRR 0.930 · nDCG@10 0.927 · 68.9% token reduction | ✅ |
+| Retrieval | Recall@5 0.974 · MRR 0.930 · nDCG@10 0.927 · 68.9% compression efficiency at equal recall† | ✅ |
+
+> **† Two different numbers, two different baselines — both correct.** The **68.9%** here is an *internal* efficiency metric: how much the compression + reranking stack shaves off **the already-retrieved passages** while holding Recall@5. The **~80%** headline is the *user-facing* claim: retrieval vs. **pasting the entire library** into the prompt (tiktoken, k=5). Pasting the whole library is a far larger baseline than naive retrieval, so the reduction against it is naturally larger. The ~80% number is intentionally the one users see; the more conservative ~69% is kept as the equal-recall reference.
 
 **Answer quality** — separate, non-gating, **LLM-as-judge** with the answer model and judge model deliberately **distinct** (no self-grading), over a 17-item QA set including 4 planted "not in corpus" probes to test that the assistant **abstains instead of hallucinating** — [full report](artifacts/answer-quality-report.md):
 
