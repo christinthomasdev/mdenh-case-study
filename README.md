@@ -95,10 +95,16 @@ The beta isn't "ship it and watch signups." It's designed to answer *is this val
 ## Screenshots
 
 **Landing — the memory-first pitch & the token wedge**
-![mdenh landing page](assets/landing-full.png)
+![mdenh landing hero — "Stop re-posting. Give your AI a memory." with the ~80% fewer tokens panel](assets/landing-hero.png)
 
-**Beta program page**
-![mdenh beta page](assets/beta.png)
+The full landing page (positioning, the three pillars, how it works):
+![mdenh full landing page](assets/landing-full.png)
+
+**Beta access — qualifying testers by the AI they use and what they'd use memory for**
+![mdenh request-beta-access page](assets/beta.png)
+
+**Privacy, in plain language — the "what happens to your content" contract**
+![mdenh privacy page](assets/privacy.png)
 
 ---
 
